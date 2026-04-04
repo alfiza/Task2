@@ -4,14 +4,13 @@
 This project creates a complete Amazon EKS (Elastic Kubernetes Service) infrastructure using Terraform, including VPC, subnets, security groups, IAM roles, and worker nodes.
 
 # Student Information
-Student ID: L00196923
 Projectd: EKS Infrastructure Deployment
 Technology Stackd: Terraform, AWS EKS, Kubernetes
 
 
 # Infrastructure Resources
-VPCd: `staging-L00196923-vpc` (10.0.0.0/16)
-EKS Clusterd: `staging-demo-L00196923`
+VPCd: `staging-vpc` (10.0.0.0/16)
+EKS Clusterd: `staging-demo`
 Subnetsd: 4 subnets across 2 AZs (2 private, 2 public)
 Worker Nodesd: t3.micro instances with auto-scaling (1-10 nodes)
 IAM Rolesd: EKS cluster and worker node roles with proper policies
