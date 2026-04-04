@@ -1,4 +1,4 @@
-# EKS Infrastructure Assignment Student ID: L00196923
+# EKS Infrastructure using Terraform
 
 # Overview
 This project creates a complete Amazon EKS (Elastic Kubernetes Service) infrastructure using Terraform, including VPC, subnets, security groups, IAM roles, and worker nodes.
